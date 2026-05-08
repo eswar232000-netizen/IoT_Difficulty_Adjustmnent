@@ -1,0 +1,8 @@
+=============== May 5, 2026 (IST) ===============
+11:34:47.853760 log@legend F·NumFile S·FileSize N·Entry C·BadEntry B·BadBlock Ke·KeyError D·DroppedEntry L·Level Q·SeqNum T·TimeElapsed
+11:34:47.993588 db@open opening
+11:34:47.995218 version@stat F·[] S·0B[] Sc·[]
+11:34:48.038885 db@janitor F·2 G·0
+11:34:48.038885 db@open done T·45.2968ms
+11:43:09.521822 db@close closing
+11:43:09.521822 db@close done T·0s
